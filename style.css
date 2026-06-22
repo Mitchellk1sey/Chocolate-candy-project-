@@ -1,0 +1,30 @@
+body {
+  font-family: arial;
+  text-align: center;
+}
+
+.box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  width: 160px;
+  border: 1px solid #000;
+  margin: 8px;
+  padding: 5px;
+  background: #fff8dc;
+}
+
+.card img {
+  width: 100%;
+}
+
+.hide {
+  display: none;
+}
+
+.yellow {
+  background: yellow;
+}
